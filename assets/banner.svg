@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Ali Hashemi, Senior LLM Researcher and Tech Lead">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101216"/>
+      <stop offset="0.6" stop-color="#14202a"/>
+      <stop offset="1" stop-color="#1a2b34"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fb8da"/>
+      <stop offset="1" stop-color="#7fb8da" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7fb8da" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#7fb8da" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="none" stroke="#343a44"/>
+  <g stroke="#7fb8da" stroke-opacity="0.16" stroke-width="1">
+    <line x1="818" y1="58" x2="915" y2="128"/>
+    <line x1="822" y1="101" x2="919" y2="99"/>
+    <line x1="822" y1="101" x2="922" y2="174"/>
+    <line x1="822" y1="101" x2="921" y2="204"/>
+    <line x1="820" y1="148" x2="915" y2="53"/>
+    <line x1="820" y1="148" x2="915" y2="128"/>
+    <line x1="815" y1="194" x2="919" y2="99"/>
+    <line x1="814" y1="237" x2="921" y2="204"/>
+    <line x1="915" y1="53" x2="1016" y2="169"/>
+    <line x1="915" y1="53" x2="1022" y2="203"/>
+    <line x1="919" y1="99" x2="1024" y2="56"/>
+    <line x1="919" y1="99" x2="1018" y2="135"/>
+    <line x1="919" y1="99" x2="1016" y2="169"/>
+    <line x1="919" y1="99" x2="1022" y2="203"/>
+    <line x1="915" y1="128" x2="1024" y2="56"/>
+    <line x1="915" y1="128" x2="1016" y2="90"/>
+    <line x1="915" y1="128" x2="1018" y2="135"/>
+    <line x1="915" y1="128" x2="1022" y2="203"/>
+    <line x1="915" y1="128" x2="1021" y2="236"/>
+    <line x1="922" y1="174" x2="1022" y2="203"/>
+    <line x1="922" y1="174" x2="1021" y2="236"/>
+    <line x1="921" y1="204" x2="1024" y2="56"/>
+    <line x1="921" y1="204" x2="1016" y2="169"/>
+    <line x1="921" y1="204" x2="1022" y2="203"/>
+    <line x1="921" y1="204" x2="1021" y2="236"/>
+    <line x1="926" y1="236" x2="1024" y2="56"/>
+    <line x1="926" y1="236" x2="1016" y2="169"/>
+    <line x1="926" y1="236" x2="1022" y2="203"/>
+    <line x1="926" y1="236" x2="1021" y2="236"/>
+    <line x1="1024" y1="56" x2="1115" y2="64"/>
+    <line x1="1016" y1="90" x2="1119" y2="230"/>
+    <line x1="1016" y1="169" x2="1115" y2="64"/>
+    <line x1="1016" y1="169" x2="1122" y2="122"/>
+    <line x1="1016" y1="169" x2="1118" y2="179"/>
+    <line x1="1022" y1="203" x2="1115" y2="64"/>
+    <line x1="1022" y1="203" x2="1122" y2="122"/>
+    <line x1="1022" y1="203" x2="1118" y2="179"/>
+    <line x1="1022" y1="203" x2="1119" y2="230"/>
+    <line x1="1021" y1="236" x2="1115" y2="64"/>
+    <line x1="1021" y1="236" x2="1122" y2="122"/>
+    <line x1="1021" y1="236" x2="1118" y2="179"/>
+    <line x1="1021" y1="236" x2="1119" y2="230"/>
+  </g>
+  <circle cx="818" cy="58" r="5" fill="#a9d3ec" opacity="1"><animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="822" cy="101" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="820" cy="148" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="815" cy="194" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="814" cy="237" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="915" cy="53" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="919" cy="99" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="915" cy="128" r="5" fill="#a9d3ec" opacity="1"><animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="922" cy="174" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="921" cy="204" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="926" cy="236" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="1024" cy="56" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="1016" cy="90" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="1018" cy="135" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="1016" cy="169" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="1022" cy="203" r="5" fill="#a9d3ec" opacity="1"><animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1021" cy="236" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="1115" cy="64" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="1122" cy="122" r="5" fill="#a9d3ec" opacity="1"><animate attributeName="opacity" values="1;0.25;1" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="1118" cy="179" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <circle cx="1119" cy="230" r="3.5" fill="#7fb8da" opacity="0.55"></circle>
+  <g font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+    <text x="64" y="108" font-size="62" font-weight="700" fill="#e7e9ec" letter-spacing="-1">Ali Hashemi</text>
+    <rect x="66" y="128" width="120" height="3" rx="1.5" fill="url(#rule)"/>
+    <text x="64" y="172" font-size="26" font-weight="500" fill="#a9d3ec">Senior LLM Researcher and Tech Lead</text>
+    <text x="64" y="214" font-size="18" fill="#9aa0aa">LLM evaluation   |   compression and distillation   |   agentic coding</text>
+    <text x="64" y="252" font-size="14" fill="#6f7782" letter-spacing="0.5">Ph.D. TU Berlin, 2022</text>
+  </g>
+</svg>
