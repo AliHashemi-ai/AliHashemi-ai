@@ -4,15 +4,15 @@
 
 <br>
 
-I am a Senior LLM Researcher and Tech Lead at [Multiverse Computing](https://multiversecomputing.com/). I work on making model quality measurable, so that compressed and post-trained LLMs ship with evidence instead of guesses. Before LLMs, I did a Ph.D. at TU Berlin on hierarchical Bayesian learning and worked on brain imaging at BIFOLD and Charité.
+I am a Senior LLM Researcher and Tech Lead at [Multiverse Computing](https://multiversecomputing.com/). I work on making model quality measurable, so that compressed and post-trained LLMs ship with evidence instead of guesses. Before LLMs, I did a Ph.D. at TU Berlin on hierarchical Bayesian learning and worked on brain imaging at Charité and QAI Labs. At BIFOLD I worked on distilling foundation models.
 
 ## What I work on
 
 - **Evaluation and release gates.** Benchmark design, eval harnesses, LLM-as-judge grading, regression testing and failure analysis that decide whether a model is ready to ship.
 - **Model factory.** I lead the evaluation part of the [model factory](https://multiversecomputing.com/model-factory), one system for data preparation, training and evaluation. [Try the interactive demo](https://multiversecomputing.com/model-factory/demo).
 - **Compression and distillation.** Knowledge distillation, block removal and quantization-aware healing for compressed LLMs, plus collaborations on compression and evaluation of [HyperNova 60B](https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605) and [Pulsar 16B](https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16).
-- **Pretraining and post-training.** Continued pretraining of large mixture-of-experts models, then SFT, preference optimization and GRPO.
-- **Agentic coding workflows.** Multi-agent coding setups with Claude Code and Codex, with quality gates for AI-written code.
+- **Pretraining and post-training.** Pretraining of large mixture-of-experts models on H200 and B300 clusters, and post-training with SFT, RLHF, DPO and GRPO.
+- **Agentic coding workflows.** Multi-agent coding setups with Claude Code and Codex CLI, with quality gates for AI-written code.
 
 ## Featured
 
